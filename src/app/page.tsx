@@ -1,3 +1,4 @@
+import About from "./components/About";
 import { LandingPage } from "./components/LandingPage";
 import styles from "./page.module.css";
 
@@ -13,6 +14,7 @@ export default function Home() {
     <div className={styles.page}>
       <h2>Hello </h2>
       <LandingPage />
+      <About />
     </div>
   );
 }
