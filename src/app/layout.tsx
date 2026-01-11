@@ -1,6 +1,5 @@
-"use client"; // ← must be at the top
+"use client";
 
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Inter, Roboto } from "next/font/google";
 import { Fira_Code } from "next/font/google";
